@@ -20,5 +20,3 @@
 ---
 
 🔗 [Xem chi tiết tại AWS Study Group](https://000001.awsstudygroup.com/vi/)
-
-aaabbb
